@@ -62,7 +62,7 @@ footer{margin-top:72px;padding:28px 0 56px;border-top:1px solid var(--rule);font
 
 <header>
   <h1>Ma liste de No-Ho-Ho-Ho-ël</h1>
-  <p class="lede">Liste de Nicolas. <strong>Merci père Noël</strong>.</p>
+  <p class="lede">Chaque article a sa photo, son prix et un lien direct vers la boutique. <strong>Merci père Noël</strong>.</p>
 </header>
 
 <div class="bar">
@@ -90,21 +90,21 @@ footer{margin-top:72px;padding:28px 0 56px;border-top:1px solid var(--rule);font
    note  : précision facultative (taille, couleur…)
 ------------------------------------------------------------------- */
 const ITEMS = [
-  {shop:"Decathlon", name:"Chaussettes de tennis hautes RS 500, noir (lot de 3)", price:"7,99 €", note:"Taille 44", img:"", url:"https://www.decathlon.be/fr/p/chaussettes-de-tennis-hautes-lot-de-3-paires-rs-500-noir/2451/c382m8379841"},
-  {shop:"Decathlon", name:"Chaussures de fitness et training, maintien et stabilité, homme, noir", price:"49,99 €", note:"Pointure 44", img:"", url:"https://www.decathlon.be/fr/p/chaussures-de-fitness-et-training-maintien-et-stabilite-homme-energy-noir/372134/c382c169c227m8967440"},
-  {shop:"Decathlon", name:"Dalle de sol musculation modulable 58 × 58 cm", price:"16 €", img:"", url:"https://www.decathlon.be/fr/p/dalle-de-sol-musculation-modulable-58x58cm/334705/m8651539"},
-  {shop:"Decathlon", name:"Kettlebell crosstraining et musculation 12 kg, gamme Pro", price:"38,99 €", img:"", url:"https://www.decathlon.be/fr/p/kettlebell-crosstraining-et-musculation-12-kg-gamme-pro/361241/c1m8930344"},
-  {shop:"Decathlon", name:"Kettlebell crosstraining et musculation 16 kg, gamme Pro", price:"49,99 €", img:"", url:"https://www.decathlon.be/fr/p/kettlebell-crosstraining-et-musculation-16-kg-gamme-pro/361216/c1c344m8930346"},
-  {shop:"Decathlon", name:"Carte cadeau numérique", price:"Montant au choix", img:"", url:"https://www.decathlon.be/fr/p/gc/carte-cadeau-numerique/X95a07585-86ad-4b21-b8ca-21257f6a8a62/m95a07585-86ad-4b21-b8ca-21257f6a8a62"},
+  {shop:"Decathlon", name:"Chaussettes de tennis hautes RS 500, noir (lot de 3)", price:"7,99 €", note:"Taille 44", img:"images/chaussettes.jpeg", url:"https://www.decathlon.be/fr/p/chaussettes-de-tennis-hautes-lot-de-3-paires-rs-500-noir/2451/c382m8379841"},
+  {shop:"Decathlon", name:"Chaussures de fitness et training, maintien et stabilité, homme, noir", price:"49,99 €", note:"Pointure 44", img:"images/chaussures.jpeg", url:"https://www.decathlon.be/fr/p/chaussures-de-fitness-et-training-maintien-et-stabilite-homme-energy-noir/372134/c382c169c227m8967440"},
+  {shop:"Decathlon", name:"Dalle de sol musculation modulable 58 × 58 cm", price:"16 €", img:"images/dalle.jpeg", url:"https://www.decathlon.be/fr/p/dalle-de-sol-musculation-modulable-58x58cm/334705/m8651539"},
+  {shop:"Decathlon", name:"Kettlebell crosstraining et musculation 12 kg, gamme Pro", price:"38,99 €", img:"images/kb12.jpeg", url:"https://www.decathlon.be/fr/p/kettlebell-crosstraining-et-musculation-12-kg-gamme-pro/361241/c1m8930344"},
+  {shop:"Decathlon", name:"Kettlebell crosstraining et musculation 16 kg, gamme Pro", price:"49,99 €", img:"images/kb16.jpeg", url:"https://www.decathlon.be/fr/p/kettlebell-crosstraining-et-musculation-16-kg-gamme-pro/361216/c1c344m8930346"},
+  {shop:"Decathlon", name:"Carte cadeau numérique", price:"Montant au choix", img:"images/carte.jpeg", url:"https://www.decathlon.be/fr/p/gc/carte-cadeau-numerique/X95a07585-86ad-4b21-b8ca-21257f6a8a62/m95a07585-86ad-4b21-b8ca-21257f6a8a62"},
 
   {shop:"Amazon", name:"L’Univers à portée de main, Christophe Galfard", price:"7,34 €", note:"Broché", asin:"2081346516", url:"https://www.amazon.com.be/dp/2081346516"},
   {shop:"Amazon", name:"Une brève histoire du temps : Du Big Bang aux trous noirs", price:"7,50 €", note:"Poche", asin:"2081452014", url:"https://www.amazon.com.be/dp/2081452014"},
   {shop:"Amazon", name:"Casio CA-53W-1ER", price:"61,11 €", asin:"B000GB1R7S", url:"https://www.amazon.com.be/dp/B000GB1R7S"},
-  {shop:"Amazon", name:"Walimex pro, toile de fond pliable 2 en 1", price:"65,36 €", asin:"B09T3MF352", url:"https://www.amazon.com.be/dp/B09T3MF352"},
-  {shop:"Amazon", name:"Organisateur de câble magnétique", price:"14,99 €", asin:"B0G92PGJM9", url:"https://www.amazon.com.be/dp/B0G92PGJM9"},
-  {shop:"Amazon", name:"WORKPRO, clé dynamométrique", price:"39,99 €", asin:"B0CQMPG4D4", url:"https://www.amazon.com.be/dp/B0CQMPG4D4"},
+  {shop:"Amazon", name:"Walimex pro, toile de fond pliable 2 en 1", price:"65,36 €", img:"images/walimex.jpeg", url:"https://www.amazon.com.be/dp/B09T3MF352"},
+  {shop:"Amazon", name:"Organisateur de câble magnétique", price:"14,99 €", img:"images/ugreen.jpeg", url:"https://www.amazon.com.be/dp/B0G92PGJM9"},
+  {shop:"Amazon", name:"WORKPRO, clé dynamométrique", price:"39,99 €", img:"images/workpro.jpeg", url:"https://www.amazon.com.be/dp/B0CQMPG4D4"},
   {shop:"Amazon", name:"SanDisk Extreme PRO, carte SD avec RescuePRO Deluxe", price:"50,29 €", note:"128 Go", asin:"B09X7FXHVJ", url:"https://www.amazon.com.be/dp/B09X7FXHVJ"},
-  {shop:"Amazon", name:"Carte cadeau Amazon.com.be", price:"Montant au choix", img:"", url:"https://www.amazon.com.be/gp/browse.html?node=27156732031"}
+  {shop:"Amazon", name:"Carte cadeau Amazon.com.be", price:"Montant au choix", img:"images/carteamazon.jpeg", url:"https://www.amazon.com.be/gp/browse.html?node=27156732031"}
 ];
 
 const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg>';
